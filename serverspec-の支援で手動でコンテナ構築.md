@@ -26,6 +26,7 @@ docker attach amazon
 # コンテナ内に入ったので、ここから構築
 
 # AWS CLI をインストール
+yum -y update
 yum -y install aws-cli
 
 # デタッチしてコンテナから出る
