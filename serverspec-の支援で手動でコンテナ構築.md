@@ -13,6 +13,9 @@ docker run --name amazon -it amazonlinux:2018.03 # default の bash で起動す
 # Ctrl+P Ctrl+Q
 # exit しないように注意
 
+# コンテナが稼働してることを確認
+docker ps
+
 # テスト実行
 rake spec
 ```
@@ -33,6 +36,14 @@ yum -y install aws-cli
 # Ctrl+P Ctrl+Q
 # exit しないように注意
 
+# コンテナが稼働してることを確認
+docker ps
+
 # もう一度テスト実行
 rake spec
 ```
+
+### トラブルシューティング
+
+#### テストが全部失敗する…
+コンテナが落ちてる？
