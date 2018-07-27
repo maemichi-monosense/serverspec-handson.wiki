@@ -11,6 +11,20 @@ Welcome to the serverspec-handson wiki!
 1. 作業用のイメージをダウンロードしておく
 `docker pull amazonlinux:1`
 
+## 概要
+serverspec の思想と構成要素について学びます。以下のキーワードを説明します:
+- serverspec
+- RSpec
+- SpecInfra
+- Infrastructure as Code
+
+更にコンテナ時代のアプリエンジニアに求められる要素を説明します:
+- container
+- docker
+- dockerfile
+- docker-compose
+- kubernetes
+
 ## 基本
 - <a class="wiki-page-link" href="/maemichi-monosense/serverspec-handson/wiki/serverspec-%E3%81%AE%E6%94%AF%E6%8F%B4%E3%81%A7%E6%89%8B%E5%8B%95%E3%81%A7%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E6%A7%8B%E7%AF%89">serverspec の支援で手動でコンテナ構築</a>
 コンテナが仕様どおりに構築できることを学びます。
