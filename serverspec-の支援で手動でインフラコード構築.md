@@ -1,0 +1,1 @@
+serverspec で自動生成した Dockerfile に spec を書き、さらにBDDしていく
