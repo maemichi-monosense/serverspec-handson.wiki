@@ -5,14 +5,33 @@ Spec (仕様) 通りに構築することを体験
 
 ## 手順
 
-```
+```shell
 # コンテナ新規作成・起動
-docker run --name amazon amazonlinux:2018.03 # default の bash で起動する
+docker run --name amazon -it amazonlinux:2018.03 # default の bash で起動する
 
 # デタッチしてコンテナから出る
 # Ctrl+P Ctrl+Q
 # exit しないように注意
 
 # テスト実行
+rake spec
+```
+
+コンテナは構築前の状態なので spec は失敗する。
+もう一度コンテナに入って、手動で構築していく。
+
+```shell
+docker attach amazon
+
+# コンテナ内に入ったので、ここから構築
+
+# AWS CLI をインストール
+yum -y install aws-cli
+
+# デタッチしてコンテナから出る
+# Ctrl+P Ctrl+Q
+# exit しないように注意
+
+# もう一度テスト実行
 rake spec
 ```
