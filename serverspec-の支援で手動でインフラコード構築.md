@@ -14,6 +14,9 @@ cd docker-image
 # amazon という名前でイメージをビルドする (コンテナではない)
 docker build . -t amazon
 
+# amazon と命名した image の存在を確認
+docker images amazon
+
 # spec 実行
 rake spec
 ```
