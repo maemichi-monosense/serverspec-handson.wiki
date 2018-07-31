@@ -59,10 +59,11 @@ rake spec
 
 ヒント: LAMPは次の要素で構成されています:
 
-Linux: Amazon Linux
-Apache: httpd package
-MySQL: mysql package
-PHP: php package
+- Linux: Amazon Linux
+- Apache: httpd package
+- MySQL: mysql package
+- PHP: php package
+
 パッケージは `yum search $name` で検索できます
 
 ### トラブルシューティング
