@@ -12,6 +12,8 @@ Welcome to the serverspec-handson wiki!
 `docker pull amazonlinux:1`
 1. Ruby をインストールしておく
 `brew install ruby`
+1. このRepository自体の最新版をクローンする
+https://github.com/maemichi-monosense/serverspec-handson
 
 ## 概要
 serverspec の思想と構成要素について学びます。以下のキーワードを説明します:
