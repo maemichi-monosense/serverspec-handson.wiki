@@ -3,14 +3,12 @@
 ## 手順
 準備
 ```shell
-cd docker-container
+cd docker-image
 
 bundle # install
 ```
 
 ```shell
-cd docker-image
-
 # amazon という名前でイメージをビルドする (コンテナではない)
 docker build . -t amazon
 
