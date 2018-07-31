@@ -47,3 +47,13 @@ rake spec
 
 #### テストが全部失敗する…
 コンテナが落ちてる？
+```
+# 稼働中のコンテナに amazon がない
+docker ps
+
+# 停止中の状態のはず
+docker ps -a
+docker start amazon # 再起動
+
+# どっちにもなければ、削除されてるので最初から
+```
