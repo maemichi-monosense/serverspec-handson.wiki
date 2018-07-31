@@ -21,6 +21,32 @@ rake spec
 
 この時点では全て成功するはず
 
+## Docker container → image
+先程は Dockerfile というレシピのようなものから docker image を作成しましたが、実はなくても image は作成できます。
+コンテナからイメージを作成する手順を試しましょう。
+コンテナ手動構築編の続きとして進めてください。
+
+```
+# コンテナが稼働中でないと作成できないので確認
+docker ps
+
+# amazon コンテナから amazon イメージを handmade タグで作成
+docker commit amazon amazon:handmade
+
+# handmade タグのイメージがあるはず
+docker image amazon
+```
+
+テスト対象のイメージの指定を変更するため、 `spec/spec_helper.rb` を次のように変更してください。
+
+```
+set :docker_image, 'amazon:handmade'
+```
+
+そして `rake spec`
+
+テストができたら `spec/spec_helper.rb` は戻しておいてください。
+
 ## 発展編
 このイメージをベースに、更に LAMP 構成を構築してください。TDDとして spec から書いてください
 
