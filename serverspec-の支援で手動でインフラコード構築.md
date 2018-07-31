@@ -1,6 +1,12 @@
 既存の Dockerfile に spec を書き、さらにBDDしていく
 
 ## 手順
+準備
+```shell
+cd docker-container
+
+bundle # install
+```
 
 ```shell
 cd docker-image
