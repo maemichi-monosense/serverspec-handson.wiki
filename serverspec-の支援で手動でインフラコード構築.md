@@ -7,4 +7,9 @@ cd docker-image
 
 # amazon という名前でイメージをビルドする (コンテナではない)
 docker build . -t amazon
+
+# spec 実行
+rake spec
 ```
+
+この時点では全て成功するはず
