@@ -10,6 +10,8 @@ Welcome to the serverspec-handson wiki!
    - その他のプラットフォームは適宜公式サイトを参照 https://docs.docker.com/install/
 1. 作業用のイメージをダウンロードしておく
 `docker pull amazonlinux:1`
+1. Ruby をインストールしておく
+`brew install ruby`
 
 ## 概要
 serverspec の思想と構成要素について学びます。以下のキーワードを説明します:
