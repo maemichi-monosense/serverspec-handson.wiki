@@ -19,3 +19,19 @@ rake spec
 ```
 
 この時点では全て成功するはず
+
+## 発展編
+このイメージをベースに、更に LAMP 構成を構築してください。TDDとして spec から書いてください
+
+手順:
+1. spec を書く
+1. Dockerfile を書く
+
+ヒント:
+LAMPは次の要素で構成されています:
+- Linux: Amazon Linux
+- Apache: httpd package
+- MySQL: mysql package
+- PHP: php package
+
+パッケージは `yum search $name` で検索できます
