@@ -28,7 +28,11 @@ rake spec
 
 手順:
 1. spec を書く
+   - package の存在は `package` でテストできます
+https://serverspec.org/resource_types.html#package
 1. Dockerfile を書く
+   - `RUN コマンド` という命令でコンテナ内でコマンドを実行できます
+   - `yum -y install` というコマンドでパッケージを自動インストールできます
 
 ヒント:
 LAMPは次の要素で構成されています:
