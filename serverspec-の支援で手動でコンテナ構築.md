@@ -55,6 +55,15 @@ rake spec
 ## 次のステップ
 次に、コンテナ上に LAMP サーバーを構築して行きましょう。
 
+`yum -y install` というコマンドでパッケージを自動インストールできます
+
+ヒント: LAMPは次の要素で構成されています:
+
+Linux: Amazon Linux
+Apache: httpd package
+MySQL: mysql package
+PHP: php package
+パッケージは `yum search $name` で検索できます
 
 ### トラブルシューティング
 
