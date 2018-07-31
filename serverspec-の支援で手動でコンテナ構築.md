@@ -4,6 +4,12 @@ Spec (仕様) 通りに構築することを体験
 副作用でコンテナに詳しくなるはず
 
 ## 手順
+準備
+```shell
+cd docker-container
+
+bundle # install
+```
 
 ```shell
 # コンテナ新規作成・起動
