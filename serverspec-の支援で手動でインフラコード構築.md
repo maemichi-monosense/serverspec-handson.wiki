@@ -49,7 +49,10 @@ set :docker_image, 'amazon:handmade'
 
 ## 発展編
 このイメージをベースに、更に LAMP 構成を構築してください。TDDとして spec から書いてください
-編集するファイルは `spec/amazon/sample_spec.rb`
+編集するファイルは `spec/amazon/sample_spec.rb` です。
+
+Dockerfile を編集したあとは、もう一度ビルドを実行して、 image を再構築します。
+
 
 手順:
 1. spec を書く
